@@ -12,7 +12,7 @@
     1. [Web Usage](Web-Usage)
     2. [API](API)
     3. [REST API Examples](API Examples)
-    4. Scripting
+    4. [Scripting](Scripting)
 1. [Contributing to SameAs-Lite](Contributing)
     1. [Setting up a development environment](Development-Environment)
     2. [Coding Standards](Coding Standards)
