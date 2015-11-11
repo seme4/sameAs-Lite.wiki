@@ -1,4 +1,4 @@
-=== Creating Stores
+### Creating Stores
 
 All Stores bundled with sameAs Lite are in the \SameAsLite\Store namespace and all take a name for the store and an array of options. For MySQL these options are:
 
@@ -14,7 +14,7 @@ TODO: Needs some more help here, so that it works better out of the box (such as
 
 For other Store options please see the documentation.
 
-=== Using Stores
+### Using Stores
 
 $store->assertPair('crisps', 'potato chips'); Create a relationship
 
@@ -24,7 +24,7 @@ $store->getCanon('potato chips'); Gets the canon for the symbol. Canons are crea
 
 $store->removeSymbol('potato chips'); Removes that symbol from the store.
 
-=== Using the WebApp
+### Using the WebApp
 
 These stores can be used by themselves and accessed directly. However sameAs Lite also comes with a WebApp that can be used to provide a RESTful API and HTML interface to interact with the store. The WebApp uses Slim for routing.
 
