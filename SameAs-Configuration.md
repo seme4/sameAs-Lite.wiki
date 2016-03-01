@@ -79,44 +79,6 @@ Restart Apache:
 
     $ systemctl restart httpd.service
 
-### Check .htaccess is configured correctly
-
-    $ cd /var/www/html/sameas-lite/
-    $ cp .htaccess ..
-    $ cd ..
-    $ mkdir data
-
-Create data/data.html:
-
-    <html> 
-     <head> 
-      <title>.htaccess Test</title> 
-     </head> 
-     <body>This is a .htaccess test</body> 
-    </html> 
-
-</p>
-
-    $ cp data/data.html .
-
-Check expected behaviour of .htaccess by visiting these URLs:
-
-| URL | Expected page |
-| --- | ------------- |
-| http://127.0.0.1/data.html | data.html |
-| http://127.0.0.1/index.php | index.php |
-| http://127.0.0.1/data/ | index.php |
-| http://127.0.0.1/data/data.html | data/data.html |
-| http://127.0.0.1/nodirectory | index.php |
-| http://127.0.0.1/nofile.php | index.php |
-| http://127.0.0.1/config.ttl | user name/password prompt then index.php |
-
-Clean up:
-
-    $ rm .htaccess
-    $ rm data.html
-    $ rm -rf data/
-
 **Troubleshooting - Could not open password file**
 
 If /var/log/apache2/error.log shows:
