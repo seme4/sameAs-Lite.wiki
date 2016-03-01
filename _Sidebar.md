@@ -19,5 +19,5 @@
     2. [Day-to-Day Development](Day-to-Day Development)
 1. [Open Source Governance](Open Source Governance)
 1. [Support](Support)
-1. [Getting In Touch](Contact)
+1. [Getting In Touch](Getting In Touch)
 1. [Legal Information](Legal Information)
