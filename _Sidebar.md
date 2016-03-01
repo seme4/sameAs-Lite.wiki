@@ -13,7 +13,7 @@
     2. [API](API)
     3. [API Examples](API Examples)
     4. [Scripting](Scripting)
-1. [Contributing to SameAs-Lite](Contributing)
+1. Contributing to SameAs-Lite
     1. [Setting up a development environment](Setting up a development environment)
     2. [Coding Standards](Coding Standards)
     2. [Day-to-Day Development](Day-to-Day Development)
