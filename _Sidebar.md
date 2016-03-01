@@ -14,7 +14,7 @@
     3. [API Examples](API Examples)
     4. [Scripting](Scripting)
 1. [Contributing to SameAs-Lite](Contributing)
-    1. [Setting up a development environment](Development-Environment)
+    1. [Setting up a development environment](Setting up a development environment)
     2. [Coding Standards](Coding Standards)
     2. [Day-to-Day Development](Development)
 1. [Open Source Governance](Open Source Governance)
