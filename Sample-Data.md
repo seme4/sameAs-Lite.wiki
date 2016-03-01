@@ -29,6 +29,10 @@ Create a new directory:
 
     $ mkdir /var/databases
 
+Adjust the permissions of the folder to be web-accessible. The user may differ from your setup. For Apache, a common user/usergroup is "www-data":
+
+    $ sudo chown www-data:www-data /var/databases
+
 Execute these SQL statements in SQLite. If necessary, replace /var/databases/sameasdb.sq3 with a path and file name that is consistent with your file system.
 
     $ sqlite3 /var/databases/sameasdb.sq3 < ./install/create_sqlite_table.sql 
