@@ -1,74 +1,27 @@
 ---
 
+Here we describe how to set up the database to power a small sample data store.
+
 ## Create a sample data store
 
-Here we describe how to set up a small sample data store you can use to check your sameAs Lite deployment.
+Adjust the install/mysql_db.sql with your chosen username and password.
+By default, it will create a user testuser with password testpass.
 
-### Populate MySQL with sample data
+Execute this statement to create the database:
 
-Create a file, create_mysql_db.sql, with SQL commands to create a database, user and password:
+    $ mysql -u root -p < ./install/create_mysql_db.sql
 
-    create database testdb;
-    create user 'testuser'@'127.0.0.1' identified by 'testpass';
-    grant all privileges on *.* to 'testuser'@'127.0.0.1';
-    flush privileges;
+### Populate the MySQL database with sample data
 
-This corresponds to a test data store already specified in index.php.
+Import the file install/create_mysql_table.sql:
 
-Execute these SQL statements in MySQL:
-
-    $ mysql -u root -p < create_mysql_db.sql
-
-Create a file, create_mysql_table.sql, with SQL commands to create a table of sample data:
-
-    use testdb;
-    create table if not exists mysqlstore (canon VARCHAR(256), symbol VARCHAR(256), PRIMARY KEY (symbol), INDEX(canon)) ENGINE = MYISAM;
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q23436", "http://www.wikidata.org/entity/Q23436");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q23436", "http://dbpedia.org/resource/Embra");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q23436", "http://data.nytimes.com/edinburgh_scotland_geo");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q23436", "http://sws.geonames.org/2650225/");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q23436", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/81482");
-
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q220966", "http://www.wikidata.org/entity/Q220966");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q220966", "http://dbpedia.org/resource/Soton");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q220966", "http://data.nytimes.com/southampton_england_geo");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q220966", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/218013");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q220966", "http://sws.geonames.org/1831142/");
-
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q6940372", "http://www.wikidata.org/entity/Q6940372");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q6940372", "http://dbpedia.org/resource/Manc");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q6940372", "http://data.nytimes.com/manchester_england_geo");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q6940372", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/155254");
-    insert into mysqlstore values("http://www.wikidata.org/entity/Q6940372", "http://sws.geonames.org/524894/");
-
-Execute these SQL statements in MySQL:
-
-    $ mysql -u root -p < create_mysql_table.sql 
+    $ mysql -u root -p < ./install/create_mysql_table.sql 
 
 
 ### Populate SQLite with sample data
 
 Create a file, create_sqlite_table.sql, with SQL commands to create a table of sample data:
 
-    create table if not exists table1 (canon TEXT, symbol TEXT PRIMARY KEY) WITHOUT ROWID;
-    create index if not exists table1_idx on table1 (canon);
-    insert into table1 values("http://www.wikidata.org/entity/Q23436", "http://www.wikidata.org/entity/Q23436");
-    insert into table1 values("http://www.wikidata.org/entity/Q23436", "http://dbpedia.org/resource/Embra");
-    insert into table1 values("http://www.wikidata.org/entity/Q23436", "http://data.nytimes.com/edinburgh_scotland_geo");
-    insert into table1 values("http://www.wikidata.org/entity/Q23436", "http://sws.geonames.org/2650225/");
-    insert into table1 values("http://www.wikidata.org/entity/Q23436", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/81482");
-
-    insert into table1 values("http://www.wikidata.org/entity/Q220966", "http://www.wikidata.org/entity/Q220966");
-    insert into table1 values("http://www.wikidata.org/entity/Q220966", "http://dbpedia.org/resource/Soton");
-    insert into table1 values("http://www.wikidata.org/entity/Q220966", "http://data.nytimes.com/southampton_england_geo");
-    insert into table1 values("http://www.wikidata.org/entity/Q220966", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/218013");
-    insert into table1 values("http://www.wikidata.org/entity/Q220966", "http://sws.geonames.org/1831142/");
-
-    insert into table1 values("http://www.wikidata.org/entity/Q6940372", "http://www.wikidata.org/entity/Q6940372");
-    insert into table1 values("http://www.wikidata.org/entity/Q6940372", "http://dbpedia.org/resource/Manc");
-    insert into table1 values("http://www.wikidata.org/entity/Q6940372", "http://data.nytimes.com/manchester_england_geo");
-    insert into table1 values("http://www.wikidata.org/entity/Q6940372", "http://data.ordnancesurvey.co.uk/id/50kGazetteer/155254");
-    insert into table1 values("http://www.wikidata.org/entity/Q6940372", "http://sws.geonames.org/524894/");
 
 If using a version of SQLite older than 3.8.2 then remove the `WITHOUT ROWID` from the first statement.
 
@@ -78,7 +31,7 @@ Create a new directory:
 
 Execute these SQL statements in SQLite. If necessary, replace /var/databases/sameasdb.sq3 with a path and file name that is consistent with your file system.
 
-    $ sqlite3 /var/databases/sameasdb.sq3 < create_sqlite_table.sql 
+    $ sqlite3 /var/databases/sameasdb.sq3 < ./install/create_sqlite_table.sql 
 
 ---
 
