@@ -16,7 +16,7 @@
 1. [Contributing to SameAs-Lite](Contributing)
     1. [Setting up a development environment](Setting up a development environment)
     2. [Coding Standards](Coding Standards)
-    2. [Day-to-Day Development](Development)
+    2. [Day-to-Day Development](Day-to-Day Development)
 1. [Open Source Governance](Open Source Governance)
 1. [Support](Support)
 1. [Getting In Touch](Contact)
