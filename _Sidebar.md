@@ -5,8 +5,8 @@
     2. [Dependency Installation](Dependency-Installation)
 1. Installation & Configuration
     1. [Environment Configuration](Environment-Configuration)
-    2. [SameAs-Configuration](SameAs-Configuration)
-    2. [Sample-Data](Sample-Data)
+    2. [SameAs Configuration](SameAs-Configuration)
+    2. [Sample Data](Sample-Data)
 1. [Data Stores](Data Stores)
 1. Usage
     1. [Web Usage](Web-Usage)
