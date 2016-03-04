@@ -18,11 +18,11 @@ sameAs Lite assumes Composer is installed in /usr/bin/composer.phar. If you have
 
 ## Install the required third-party libraries
 
-    $ composer install
+    $ make install
 
 To include the development libraries, use
 
-    $ composer install-dev
+    $ make install-dev
 
 ---
 
