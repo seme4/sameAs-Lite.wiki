@@ -46,7 +46,7 @@ Multiple stores can be added. Each store must start with the store name in squar
 
 Here are two sample configurations from the config.ini to get you started:
 
-===== SQLite Store
+### SQLite Store
         [teststore] ;the name of the datastore (used for tables)
 	type = "SQLiteStore"
 	location = "./db/sameaslite-store.db"
@@ -63,7 +63,7 @@ Here are two sample configurations from the config.ini to get you started:
 	contact[email] = "Joe.Bloggs@acme.org"
 	contact[telephone] = "0123456789"
 
-===== MySQL Store
+### MySQL Store
 
         [mysqlstore] ;the name of the datastore (used for tables)
 	type = "MySQLStore"
