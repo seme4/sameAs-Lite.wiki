@@ -16,6 +16,12 @@ sameAs Lite assumes Composer is installed in /usr/bin/composer.phar. If you have
 
 ---
 
+## Install the required third-party libraries
+
+    $ composer install
+
+---
+
 ## Configure htaccess authentication
 
 [htaccess](http://httpd.apache.org/docs/current/howto/htaccess.html) is an Apache component for text file-based authentication of directory and file access. It is used to restrict access to sameAs Lite files.
