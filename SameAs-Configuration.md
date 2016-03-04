@@ -24,6 +24,8 @@ To include the development libraries, use
 
     $ make install-dev
 
+See the included Makefile for all available options.
+
 ---
 
 ## Configure htaccess authentication
