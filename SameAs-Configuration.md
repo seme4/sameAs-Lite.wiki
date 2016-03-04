@@ -20,6 +20,10 @@ sameAs Lite assumes Composer is installed in /usr/bin/composer.phar. If you have
 
     $ composer install
 
+To include the development libraries, use
+
+    $ composer install-dev
+
 ---
 
 ## Configure htaccess authentication
