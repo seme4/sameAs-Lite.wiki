@@ -46,6 +46,8 @@ to:
 
     AuthUserFile /var/www/html/sameas-lite/auth.htpasswd
 
+or equivalent for your installation path.
+
 Allow Apache to read these files:
 
     $ chmod 0644 .htaccess
