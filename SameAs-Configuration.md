@@ -50,8 +50,7 @@ or equivalent for your installation path.
 
 Allow Apache to read these files:
 
-    $ chmod 0644 .htaccess
-    $ chmod 0644 auth.htpasswd
+    $ chmod 0644 .htaccess auth.htpasswd
 
 ### Ubuntu 14.04
 
