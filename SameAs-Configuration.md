@@ -52,6 +52,8 @@ Allow Apache to read these files:
 
     $ chmod 0644 .htaccess auth.htpasswd
 
+## Enable Apache to use .htaccess and some other configuration options
+
 ### Ubuntu 14.04
 
 Edit /etc/apache2/sites-enabled/000-default.conf and add under:
@@ -60,6 +62,7 @@ Edit /etc/apache2/sites-enabled/000-default.conf and add under:
 
 the following:
 
+    AllowEncodedSlashes On
     <Directory "/var/www/html">
       AllowOverride All
     </Directory>
@@ -76,6 +79,7 @@ Restart Apache:
 
 Edit /etc/httpd/conf/httpd.conf and, within:
 
+    AllowEncodedSlashes On
     <Directory "/var/www/html">
       AllowOverride All
     </Directory>
