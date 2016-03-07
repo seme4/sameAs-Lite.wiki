@@ -38,11 +38,7 @@ Add youself as a user to auth.htpasswd:
     New password: PASSWORD
     Re-type new password: PASSWORD
 
-Edit .htaccess and change:
-
-    AuthUserFile auth.htpasswd
-
-to:
+Edit .htaccess and add the line
 
     AuthUserFile /var/www/html/sameas-lite/auth.htpasswd
 
