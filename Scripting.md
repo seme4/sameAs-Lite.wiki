@@ -4,7 +4,8 @@
     <?php
 
     // Composer autoload
-    require_once 'vendor/autoload.php'; // assuming we are in the SameAsLite webroot. Adjust the path, if necessary.
+    // assuming we are in the SameAsLite webroot. Adjust the path, if necessary.
+    require_once 'vendor/autoload.php';
 
     // Init the store
 
