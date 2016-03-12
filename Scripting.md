@@ -1,4 +1,4 @@
-### Creating Stores
+### Extending SameAs-Lite with new stores
 
 All Stores bundled with sameAs Lite are in the \SameAsLite\Store namespace and all take a name for the store and an array of options. For MySQL these options are:
 
