@@ -50,7 +50,7 @@
     // disconnect from db
     $store->disconnect();
 
-?>
+    ?>
 
 The output could look like this (if using SameAs-Lite with literal values):
 
