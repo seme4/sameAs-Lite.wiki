@@ -1,6 +1,71 @@
 ### Using SameAs-Lite from within other scripts
 
 
+    <?php
+
+    // Composer autoload
+    require_once 'vendor/autoload.php'; // assuming we are in the SameAsLite webroot. Adjust the path, if necessary.
+
+    // Init the store
+
+    // if using a MySQL store:
+    /*
+    $options = [
+        'username' => 'testuser',
+        'password' => 'testpass',
+        'dbName' => 'teststore',
+        'host' => 'localhost',
+        'port' => '',
+        'charset' => '',
+    ];
+    // Note: the store 'teststore' will be created if it does not exist
+    $store = new \SameAsLite\Store\MySQLStore('teststore', $options);
+    */
+
+    // if using a SQLLite store:
+    $options = [
+        'location' => './db/sameaslite-store.db', // adjust this to your SQLite db location
+    ];
+    // Note: the store 'teststore' will be created if it does not exist
+    $store = new \SameAsLite\Store\SQLiteStore('teststore', $options);
+
+    // connect to the store
+    $store->connect();
+
+    // check if we are connected
+    if (!$store->isConnected()) {
+	die("Something went wrong with connecting to the DB. Check permissions, db location, store config, etc.");
+    }
+
+    // do some queries - see the available methods in SQLiteStore.php
+    print PHP_EOL . "Querying some stuff out of the store: " . $store->getStoreName() . PHP_EOL;
+    print "-----------".PHP_EOL;
+
+    var_dump($store->querySymbol('Frankfurt'));
+    // or if you've added resource URIs instead of literals to your store:
+    var_dump($store->querySymbol('http://dbpedia.org/resource/Frankfurt'));
+
+
+// The output could look like this:
+/*
+	Querying some stuff out of the store: teststore
+	-----------
+	array(7) {
+	  [0] =>
+	  string(3) "FFM"
+	  [1] =>
+	  string(8) "Franfurt"
+	  [2] =>
+	  string(9) "Frankfurt"
+	  [3] =>
+	  string(15) "Frankfurt a. M."
+	  [4] =>
+	  string(17) "Frankfurt am Main"
+	}
+*/
+
+// disconnect from db
+$store->disconnect();
 
 ### Using Stores
 
