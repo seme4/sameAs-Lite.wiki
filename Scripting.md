@@ -1,18 +1,6 @@
-### Extending SameAs-Lite with new stores
+### Using SameAs-Lite from within other scripts
 
-All Stores bundled with sameAs Lite are in the \SameAsLite\Store namespace and all take a name for the store and an array of options. For MySQL these options are:
 
-[
-  'username' => <string>,
-  'password' => <string>,
-  'dbName' => <string, default=sameAsLite>,
-  'host' => <string default=localhost>,
-  'port' => <int, optional>,
-  'charset' => <string, optional>
-]
-TODO: Needs some more help here, so that it works better out of the box (such as username/password).
-
-For other Store options please see the documentation.
 
 ### Using Stores
 
@@ -38,3 +26,19 @@ Finally, run the app using run().
 
 $app->run();
 A full example can be found in examples/manual.php
+
+### Extending SameAs-Lite with new stores
+
+All Stores bundled with sameAs Lite are in the \SameAsLite\Store namespace and all take a name for the store and an array of options. For MySQL these options are:
+
+[
+  'username' => <string>,
+  'password' => <string>,
+  'dbName' => <string, default=sameAsLite>,
+  'host' => <string default=localhost>,
+  'port' => <int, optional>,
+  'charset' => <string, optional>
+]
+TODO: Needs some more help here, so that it works better out of the box (such as username/password).
+
+For other Store options please see the documentation.
