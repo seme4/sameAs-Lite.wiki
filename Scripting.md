@@ -16,8 +16,8 @@
         'password' => 'testpass',
         'dbName' => 'teststore',
         'host' => 'localhost',
-        'port' => '',
-        'charset' => '',
+        'port' => '3306',
+        'charset' => 'utf8',
     ];
     // Note: the store 'teststore' will be created if it does not exist
     $store = new \SameAsLite\Store\MySQLStore('teststore', $options);
