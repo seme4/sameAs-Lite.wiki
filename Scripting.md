@@ -47,9 +47,13 @@
     // or if you've added resource URIs instead of literals to your store:
     var_dump($store->querySymbol('http://dbpedia.org/resource/Frankfurt'));
 
+    // disconnect from db
+    $store->disconnect();
 
-// The output could look like this:
-/*
+?>
+
+The output could look like this (if using SameAs-Lite with literal values):
+
 	Querying some stuff out of the store: teststore
 	-----------
 	array(7) {
@@ -64,10 +68,6 @@
 	  [4] =>
 	  string(17) "Frankfurt am Main"
 	}
-*/
-
-// disconnect from db
-$store->disconnect();
 
 ### Using Stores
 
