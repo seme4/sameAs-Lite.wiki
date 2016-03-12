@@ -35,7 +35,8 @@
 
     // check if we are connected
     if (!$store->isConnected()) {
-	die("Something went wrong with connecting to the DB. Check permissions, db location, store config, etc.");
+        die("Something went wrong with connecting to the DB.
+        Check permissions, db location, store config, etc.");
     }
 
     // do some queries - see the available methods in SQLiteStore.php
